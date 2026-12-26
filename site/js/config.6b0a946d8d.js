@@ -1,1 +1,0 @@
-window.BP={"web": 1, "lib": "lib/", "fonts": 1, "wish": {"url": "https://aemecupbljpvuxbrloqj.supabase.co", "key": "sb_publishable_428LsaXW0aHsJmPD0GlFOw_T-lwz42e"}, "home": "https://raveplan.com"};
